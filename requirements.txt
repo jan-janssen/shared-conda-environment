@@ -1,4 +1,4 @@
-ase==3.29.0
+ase==3.30.0
 assyst==0.16.0
 atomistics==0.3.10
 calphy==2.3.1
