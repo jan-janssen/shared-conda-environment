@@ -4,7 +4,7 @@ atomistics==0.3.10
 calphy==2.3.1
 custodian==2026.10.21
 executorlib==1.10.3
-jupyterlab==4.6.6
+jupyterlab==4.6.7
 landau==1.11.0
 lxml==6.2.0
 matplotlib==3.11.2
